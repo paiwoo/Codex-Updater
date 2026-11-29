@@ -1,3 +1,6 @@
+> [!NOTE]
+> **已停止维护并归档（2026-11-29）**：近期 Codex 桌面端在 Windows 上的自动更新兼容性问题已由官方修复，不再需要本工具作为绕过方案。本项目已停止维护并设为只读归档，请直接使用官方 Codex 客户端内置更新。
+
 <div align="center">
 
 <img src="public/icon.svg" alt="Codex Updater 图标" width="72" height="72">

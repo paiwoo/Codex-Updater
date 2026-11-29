@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived / Unmaintained (2026-11-29)**: Recent official Codex desktop releases on Windows have resolved the built-in auto-update compatibility issues this tool was created to work around. This project is no longer maintained and has been archived for reference. Please update directly through the official Codex desktop app.
+
 <div align="center">
 
 <img src="public/icon.svg" alt="Codex Updater icon" width="72" height="72">
